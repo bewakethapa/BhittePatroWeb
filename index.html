@@ -1,0 +1,188 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><title>Bhitte Patro</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Bhitte Patro"><meta name="apple-mobile-web-app-status-bar-style" content="black"><style>
+@font-face{font-family:P;src:url(Poppins-Regular.ttf)}@font-face{font-family:P;font-weight:700;src:url(Poppins-Bold.ttf)}@font-face{font-family:N;src:url(FreeSans.ttf)}
+html{font-size:calc(100vw/10.8);background:#111215}*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;color:#f2f2f2;font:.42rem/1.3 P,sans-serif}#app{min-height:100vh;display:flex;flex-direction:column;padding:.6rem .4rem .4rem}
+header{display:flex;align-items:center;gap:.5rem;margin:0 .1rem .5rem}header h1{font-size:.57rem;margin:0;flex:1}.back{font-size:.56rem;font-weight:700;padding:0 .2rem}
+.np{font-family:N}.gr{color:#9aa0a8}.r{color:#ff6b6b}.b{color:#5aa9ff}.gn{color:#35c46a}small,.sm{font-size:.3rem}
+.card{background:#1d1e22;border-radius:.28rem;padding:.3rem .4rem;margin-bottom:.25rem;display:flex;align-items:center;gap:.3rem;min-height:1.4rem;position:relative}.card>.grow{flex:1;min-width:0}.card small{display:block;color:#9aa0a8}
+.g{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;margin:0 -.18rem}.g>p{margin:0 0 .15rem;font-size:.3rem;font-weight:700;color:#9aa0a8}
+.d{height:1.6rem;border:1px solid #34373c;position:relative;line-height:1;padding-top:.2rem}.d b{display:block;font-size:.48rem}.d small{display:block;font-size:.2rem;margin:.1rem 0;color:#9aa0a8;white-space:nowrap}.d i{font:normal .3rem N}
+.d.r,.d.b{}.d.o,.d.o small{color:#5c5f66}.d.t:before{content:"";position:absolute;inset:.05rem;background:#d92626;border-radius:.2rem;z-index:-1}.d.t,.d.t small{color:#fff}
+.dot{position:absolute;right:.1rem;top:.12rem;width:.15rem;height:.15rem;border-radius:1rem;background:#5aa9ff}.sq{position:absolute;left:.14rem;top:.14rem;width:.14rem;height:.16rem;background:#ffd166}
+.fest{display:block;padding:.35rem .3rem;margin-top:.25rem}.fest h2{font-size:.38rem;margin:0 0 .25rem}.ev{display:flex;gap:.22rem;align-items:center;height:.68rem;font-size:.3rem}.ev i{width:.18rem;height:.18rem;border-radius:1rem;background:currentColor;flex:none}.ev b{width:1.3rem;color:#f2f2f2}.ev span{flex:1;color:#f2f2f2}
+.clk{text-align:center;padding:.4rem 0;gap:0}.clk div{flex:1;color:#9aa0a8}.clk div+div{border-left:.03rem solid #44474d}.clk b{display:block;color:#f2f2f2;font-size:.68rem}
+.btn{display:block;width:100%;min-height:1.1rem;border:0;border-radius:.55rem;background:#d92626;color:#fff;font:700 .42rem P;margin-top:.3rem}.push{margin-top:auto;padding-top:.3rem}
+input,textarea{font:inherit;color:#f2f2f2;background:none;border:0;outline:0;width:100%;padding:0;color-scheme:dark}.pick{position:absolute;inset:0;opacity:0}
+.sw{appearance:none;width:1.2rem;height:.66rem;border-radius:.33rem;background:#55585f;position:relative;flex:none;margin:0}.sw:after{content:"";position:absolute;width:.54rem;height:.54rem;border-radius:1rem;background:#fff;top:.06rem;left:.06rem}.sw:checked{background:#35c46a}.sw:checked:after{left:.6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.16rem;margin-bottom:.25rem}.chips span{background:#1d1e22;border-radius:.28rem;padding:.2rem .28rem;font-size:.32rem}.chips .on{background:#d92626}h3{font-size:.4rem;margin:.2rem .15rem}
+.mk{width:.66rem;height:.66rem;border-radius:1rem;background:#e5383b;flex:none;display:flex;align-items:center;justify-content:center;font:700 .4rem sans-serif}.mk.ok{background:#35c46a}
+.bar{height:.22rem;border-radius:1rem;background:#e5383b;margin:.1rem .1rem .35rem;overflow:hidden}.bar i{display:block;height:100%;background:#35c46a}
+.shade{position:fixed;inset:0;background:#111215}.drawer{position:absolute;left:0;top:0;bottom:0;width:7.2rem;background:#1d1e22;border-radius:0 .28rem .28rem 0;padding:1rem .6rem}.drawer h1{font-size:.56rem;margin:0 0 1.1rem}.drawer p{font-size:.46rem;margin:0;height:1.5rem}
+html{touch-action:pan-y}#app{padding-bottom:.7rem}.dots{position:fixed;bottom:.12rem;left:0;right:0;display:flex;justify-content:center;gap:.18rem;pointer-events:none}.dots i{width:.17rem;height:.17rem;border-radius:1rem;background:#55585f}.dots .on{background:#fff}
+.fromR{animation:r .22s ease-out}.fromL{animation:l .22s ease-out}@keyframes r{from{transform:translateX(100%)}}@keyframes l{from{transform:translateX(-100%)}}body{overflow-x:hidden}
+header{gap:.32rem}
+html{font-size:calc(min(100vw,480px)/10.8)}body{max-width:480px;margin:0 auto;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+#app{min-height:calc(100vh - env(safe-area-inset-top) - env(safe-area-inset-bottom));min-height:calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom))}.dots{bottom:calc(.12rem + env(safe-area-inset-bottom))}input,textarea{border-radius:0}.d,.back,.card,p,.chips span{cursor:pointer}
+.card small.b{color:#5aa9ff;padding-top:.12rem}
+</style><div id="app"></div><input type="file" id="file" hidden>
+<script>
+function share(name,text,type){const file=new File([text],name,{type});
+ const down=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=name;a.click()};
+ if(navigator.canShare&&navigator.canShare({files:[file]}))navigator.share({files:[file]}).catch(e=>{if(e.name!='AbortError')down()});else down()}
+window.Native={save:(n,t)=>share(n,t,n.endsWith('.txt')?'text/plain':'application/json'),sync(){}};
+
+const $=s=>document.querySelector(s),get=(k,d)=>JSON.parse(localStorage.getItem(k))??d,put=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
+const esc=s=>String(s).replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const iso=d=>d.toLocaleDateString('sv'),np=n=>String(n).replace(/\d/g,x=>'०१२३४५६७८९'[x]);
+const MN='बैशाख जेठ असार साउन भदौ असोज कात्तिक मंसिर पुष माघ फागुन चैत'.split(' ');
+const STARTS=[['2026-11-17',2083,8],['2026-12-16',2083,9],['2027-01-15',2083,10],['2027-02-13',2083,11],['2027-03-15',2083,12],['2027-04-14',2084,1],['2027-05-15',2084,2],['2027-06-15',2084,3],['2027-07-17',2084,4],['2027-08-17',2084,5],['2027-09-17',2084,6],['2027-10-17',2084,7],['2027-11-16',2084,8],['2027-12-16',2084,9]];
+const EV={};const add=(d,n,r,h=true)=>(EV[d]=EV[d]||[]).push({name:n,region:r,holiday:h});
+'01-11 Prithvi Jayanti,01-15 Maghe Sankranti,01-30 Martyrs’ Day,02-07 Sonam Lhosar,03-06 Maha Shivaratri,03-21 Holi (hills),03-22 Holi (Terai),04-14 Nepali New Year 2084,05-20 Buddha Jayanti'.split(',').forEach(s=>add('2027-'+s.slice(0,5),s.slice(6),'NP'));
+add('2027-02-11','Saraswati Puja','NP',false);
+'01-01 New Year’s Day,01-26 Australia Day,03-08 Labour Day,03-26 Good Friday,03-27 Easter Saturday,03-28 Easter Sunday,03-29 Easter Monday,04-25 Anzac Day,06-14 King’s Birthday,11-02 Melbourne Cup,12-25 Christmas Day,12-26 Boxing Day,12-27 Christmas holiday,12-28 Boxing Day holiday'.split(',').forEach(s=>add('2027-'+s.slice(0,5),s.slice(6),'VIC'));
+'12-07 Bala Chaturdashi,12-14 Vivah Panchami'.split(',').forEach(s=>add('2026-'+s.slice(0,5),s.slice(6),'NP',false));
+'12-24 Yomari Punhi / Udhauli,12-25 Christmas Day,12-30 Tamu Lhosar'.split(',').forEach(s=>add('2026-'+s.slice(0,5),s.slice(6),'NP'));
+'12-25 Christmas Day,12-26 Boxing Day,12-28 Boxing Day holiday'.split(',').forEach(s=>add('2026-'+s.slice(0,5),s.slice(6),'VIC'));
+function tithi(s){
+ const t0=Date.parse(s+'T00:00Z'),doy=(t0-Date.parse(s.slice(0,4)+'-01-01'))/864e5;
+ const rise=6.03+.85*Math.cos(2*Math.PI*(doy+10)/365)-5.75;
+ const T=((t0+rise*36e5)/864e5+2440587.5-2451545)/36525,S=x=>Math.sin(x*Math.PI/180);
+ const M=357.52911+35999.05029*T,sun=280.46646+36000.76983*T+1.9146*S(M)+.02*S(2*M);
+ const D=297.8501921+445267.1114*T,m=134.9633964+477198.8675*T,F=93.272095+483202.0175*T;
+ const moon=218.3164477+481267.88123*T+6.289*S(m)+1.274*S(2*D-m)+.658*S(2*D)+.214*S(2*m)-.186*S(M)-.114*S(2*F)+.059*S(2*D-2*m)+.057*S(2*D-M-m)+.053*S(2*D+m)+.046*S(2*D-M)-.041*S(M-m)-.035*S(D)-.03*S(M+m);
+ const i=Math.floor((((moon-sun)%360+360)%360)/12);
+ return i==14?'Purnima':i==29?'Aunshi':'Pratipada Dwitiya Tritiya Chaturthi Panchami Shasthi Saptami Ashtami Nawami Dashami Ekadashi Dwadashi Trayodashi Chaturdashi'.split(' ')[i%15];
+}
+function info(s){
+ const db=get('db',{})[s]||{};let bs=db.bs;
+ if(!bs){const m=STARTS.filter(x=>x[0]<=s).pop();if(m&&s<'2028-01-14')bs=m[1]+'-'+m[2]+'-'+(Math.round((Date.parse(s)-Date.parse(m[0]))/864e5)+1)}
+ const [y,mo,d]=bs?bs.split('-').map(Number):[];
+ return{y,mo,d,tithi:db.tithi||tithi(s),ev:[...(db.events||EV[s]||[]),...get('hol',[]).filter(h=>h.date==s)]};
+}
+let view='cal',tab='day',anim='',cur=new Date(),day,month,f,hf;cur.setDate(1);
+const today=()=>iso(new Date()),fmt=(s,o)=>new Date(s+'T12:00').toLocaleDateString('en-AU',o);
+const long=s=>fmt(s,{weekday:'short',day:'numeric',month:'long',year:'numeric'});
+const clockT=t=>new Date('2027-01-01T'+t).toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'});
+function go(v){if(v=='rem'&&view=='cal')tab='day';if(v=='day'&&!day)day=today();view=v;if(v=='list')month=today().slice(0,7);draw();scrollTo(0,0)}
+const parent={addrem:'rem',addhol:'hol'},PAGES=['cal','rem','day'];
+function back(){if(view=='cal')return false;go(parent[view]||'cal');return true}
+const head=t=>`<header><span class="back" onclick="back()">&lt;</span><h1>${t}</h1></header>`;
+const btn=(t,a)=>`<button class="btn" onclick="${a}">${t}</button>`;
+const sw=(on,a)=>`<input type="checkbox" class="sw" ${on?'checked':''} onclick="event.stopPropagation()" onchange="${a}">`;
+function draw(){$('#app').innerHTML={cal,menu,day:dayView,rem,addrem,list,hol,addhol,data,world,readme}[view]()+(PAGES.includes(view)?`<div class="dots">${PAGES.map(p=>`<i class="${p==view?'on':''}"></i>`).join('')}</div>`:'');$('#app').className=anim;anim=''}
+const ZONES={'Australia/Melbourne':'Melbourne','Asia/Kathmandu':'Nepal','Australia/Sydney':'Sydney','Australia/Canberra':'Canberra','Australia/Brisbane':'Brisbane','Australia/Adelaide':'Adelaide','Australia/Perth':'Perth','Australia/Hobart':'Hobart','Australia/Darwin':'Darwin','America/Chicago':'Dallas'};
+const zones=()=>get('zones',['Australia/Melbourne','Asia/Kathmandu']);
+function clock(){return zones().map(z=>{const d=new Date();return `<div>${ZONES[z]}<b style="${zones().length>2?'font-size:.5rem':''}">${d.toLocaleTimeString('en-US',{timeZone:z,hour:'numeric',minute:'2-digit'})}</b><span class="sm">${d.toLocaleDateString('en-AU',{timeZone:z,weekday:'short',day:'numeric',month:'short'})}</span></div>`}).join('')}
+function world(){const l=zones();return head('World clock')+'<p class="gr sm">Choose up to three.</p>'+Object.entries(ZONES).map(([z,n])=>`<div class="card"><span class="grow">${n}</span>${sw(l.includes(z),`zone('${z}')`)}</div>`).join('')}
+function zone(z){let l=zones();if(l.includes(z)){if(l.length>1)l=l.filter(x=>x!=z)}else if(l.length<3)l.push(z);else alert('Turn one clock off first.');put('zones',l);draw()}
+setInterval(()=>{if($('#clk'))$('#clk').innerHTML=clock()},10000);
+function cal(){
+ const y=cur.getFullYear(),m=cur.getMonth(),first=(cur.getDay()+6)%7,days=new Date(y,m+1,0).getDate();let cells='',ev='';
+ for(let i=0;i<Math.ceil((first+days)/7)*7;i++){
+  const d=new Date(y,m,1-first+i),s=iso(d),x=info(s),inm=d.getMonth()==m,has=c=>x.ev.some(e=>e.region==c&&e.holiday);
+  const j=get('j:'+s),col=!inm?'o':d.getDay()%6==0||has('NP')?'r':has('VIC')?'b':'';
+  cells+=`<div class="d ${col} ${s==today()?'t':''}" onclick="day='${s}';go('day')">${has('VIC')&&inm?'<span class="dot"></span>':''}${j?'<span class="sq"></span>':''}<b>${d.getDate()}</b><small>${x.tithi}</small><i>${x.d?np(x.d):''}</i></div>`;
+  if(inm)x.ev.forEach(e=>ev+=`<div class="ev ${e.region=='VIC'?'b':'r'}"><i></i><b>${d.getDate()} ${fmt(s,{month:'short'})}</b><span>${esc(e.name)}</span>${e.region=='VIC'?'VIC':'Nepal'}</div>`);
+ }
+ const a=info(iso(cur)),z=info(iso(new Date(y,m,days)));
+ return `<header><div style="flex:1"><h1 style="font-size:.5rem;white-space:nowrap">${cur.toLocaleString('en-AU',{month:'long'})} ${y}</h1><div class="np gr">${a.mo?MN[a.mo-1]+(z.mo&&z.mo!=a.mo?' / '+MN[z.mo-1]:'')+' '+np(z.y||a.y):''}</div></div><b class="back" aria-label="Current month" onclick="cur=new Date();cur.setDate(1);draw()">↻</b><b class="back" onclick="move(-1)">&lt;</b><b class="back" onclick="move(1)">&gt;</b><b class="back" onclick="go('menu')">☰</b></header>
+ <div class="g">${'Mon Tue Wed Thu Fri Sat Sun'.split(' ').map((w,i)=>`<p class="${i>4?'r':''}">${w}</p>`).join('')}${cells}</div><div class="card fest"><h2>Festivals &amp; holidays</h2>${ev}</div><div class="card clk push" id="clk">${clock()}</div>`;
+}
+function move(n){cur.setMonth(cur.getMonth()+n);draw()}
+function menu(){return `<div class="shade" onclick="go('cal')"><div class="drawer"><h1>Bhitte Patro</h1>${[['Set / view reminders','rem'],['Edit checklist','list'],['Edit holidays','hol'],['World clock','world'],['Readme','readme'],['Import / back up','data']].map(a=>`<p onclick="event.stopPropagation();go('${a[1]}')">${a[0]}</p>`).join('')}</div></div>`}
+
+const setFor=d=>get('cl',[]).filter(s=>s.from<=d).pop()||{items:[],off:false};
+const journal=()=>get('j:'+day,{items:[],note:'',ticks:{}});
+function keep(j){put('j:'+day,j);draw()}
+function entries(){const j=journal(),s=setFor(day),t=j.ticks||{},n=new Set(s.off?[]:s.items);Object.keys(t).forEach(k=>n.add(k));return[...[...n].map(k=>({text:k,ok:!!t[k],daily:true})),...j.items]}
+function dayView(){
+ const j=journal(),x=info(day),l=entries(),ok=l.filter(i=>i.ok).length,r=l.filter(i=>i.daily).length;
+ return head(fmt(day,{weekday:'short'})+', '+fmt(day,{day:'numeric',month:'short'})+'</h1><b class="back" onclick="step(-1)">&lt;</b><b class="back" onclick="step(1)">&gt;</b><h1 style="flex:0">')+`<div style="margin:-.4rem 0 .4rem .9rem"><div class="np gr">${x.d?MN[x.mo-1]+' '+np(x.d)+', '+np(x.y):''}</div><div class="r sm">${x.ev.map(e=>esc(e.name)).join(', ')}</div></div>
+ <h3>${ok} done, ${l.length-ok} not done</h3><div class="bar"><i style="width:${l.length?100*ok/l.length:0}%"></i></div>`+
+ l.map((i,n)=>`<div class="card"><span class="mk ${i.ok?'ok':''}" onclick="flip(${n})">${i.ok?'✓':'✕'}</span><span class="grow">${esc(i.text)}<small>${i.daily?'Repeats daily':'Just this day'}</small></span>${i.daily?'':`<span class="gr" onclick="drop(${n-r})">✕</span>`}</div>`).join('')+
+ `<div class="card"><input id="it" placeholder="+  Add item" onchange="addItem()"></div><h3>Note</h3><div class="card"><textarea rows="4" oninput="note(this.value)">${esc(j.note)}</textarea></div><div class="push gr sm">Saves to ${day}.txt</div>${btn('Save','saveTxt()')}`;
+}
+function step(n){const d=new Date(day+'T12:00');d.setDate(d.getDate()+n);day=iso(d);draw()}
+function flip(n){const j=journal(),l=entries(),e=l[n];if(e.daily){j.ticks=j.ticks||{};j.ticks[e.text]=!e.ok}else{const i=j.items[n-l.filter(x=>x.daily).length];i.ok=!i.ok}keep(j)}
+function drop(n){const j=journal();j.items.splice(n,1);keep(j)}
+function addItem(){const t=$('#it').value.trim();if(!t)return;const j=journal();j.items.push({text:t,ok:false});keep(j)}
+function note(v){const j=journal();j.note=v;put('j:'+day,j)}
+function saveTxt(){const j=journal();put('j:'+day,j);Native.save(day+'.txt',long(day)+'\n\n'+entries().map(i=>(i.ok?'✅ ':'❌ ')+i.text).join('\n')+'\n\nNote:\n'+j.note+'\n')}
+
+const from=()=>month==today().slice(0,7)?today():month+'-01';
+const nextM=()=>{const[y,m]=month.split('-').map(Number);return iso(new Date(y,m,1))};
+function change(fn,at=from()){const c=get('cl',[]),s=JSON.parse(JSON.stringify(setFor(at)));s.from=at;fn(s);put('cl',[...c.filter(x=>x.from!=at),s].sort((a,b)=>a.from.localeCompare(b.from)));draw()}
+function shift(n){const[y,m]=month.split('-').map(Number),v=iso(new Date(y,m-1+n,1)).slice(0,7);if(v>=today().slice(0,7))month=v;draw()}
+function list(){const s=setFor(from());return head('Edit checklist')+`<div class="card"><span class="grow">Repeat every day</span>${sw(!s.off,"const v=!this.checked;change(s=>s.off=v)")}</div><header style="margin-top:.2rem"><h1 style="font-size:.44rem">${fmt(month+'-01',{month:'long',year:'numeric'})}</h1><b class="back" onclick="shift(-1)">&lt;</b><b class="back" onclick="shift(1)">&gt;</b></header>`+
+ s.items.map((t,n)=>`<div class="card"><span class="grow">${esc(t)}</span><span class="gr sm" onclick="ren(${n})">Edit</span><span class="r" style="font-size:.56rem;padding:0 .2rem" onclick="change(s=>s.items.splice(${n},1))">×</span></div>`).join('')+
+ `<div class="card"><input id="ci" placeholder="+  Add item" onchange="addCl()"></div><div class="gr sm">Changes apply from ${fmt(from(),{day:'numeric',month:'short'})}.<br>Past days stay as you ticked them.</div><div class="push">${btn('Copy to '+fmt(nextM(),{month:'long'}),'copyNext()')}${btn('Save',"go('cal')")}</div>`}
+function addCl(){const t=$('#ci').value.trim();if(t)change(s=>{if(!s.items.includes(t))s.items.push(t)})}
+function ren(n){const t=(prompt('Edit item',setFor(from()).items[n])||'').trim();if(t)change(s=>s.items[n]=t)}
+function copyNext(){const s=setFor(from()),nx=nextM();change(x=>{x.items=[...s.items];x.off=s.off},nx);alert('Copied to '+fmt(nx,{month:'long'}))}
+
+function setRem(l){put('rem',l);Native.sync(JSON.stringify(l));draw()}
+const ord=n=>n+(['th','st','nd','rd'][n%100>10&&n%100<14?0:n%10]||'th');
+function describe(r){const s=iso(new Date(r.at)),t=clockT(new Date(r.at).toTimeString().slice(0,5));
+ return({daily:'Every day',month:r.dom?ord(r.dom)+' of every month':'Last day of every month',fort:'Every fortnight',week:'Every week',year:'Every year, '+fmt(s,{day:'numeric',month:'short'}),days:'Every '+r.n+' days'}[r.rep]||long(s))+', '+t}
+function dues(r,a,b){const out=[],s=new Date(r.at),dom=r.dom??s.getDate();
+ for(let d=new Date(a);d<=b;d.setDate(d.getDate()+1)){const k=iso(d),n=Math.round((Date.parse(k)-Date.parse(iso(s)))/864e5),last=new Date(d.getFullYear(),d.getMonth()+1,0).getDate(),
+  dm=dd=>d.getDate()==(dd?Math.min(dd,last):last);
+  if(n<0||(r.end&&k>r.end))continue;
+  if({daily:1,week:n%7==0,fort:n%14==0,days:n%(r.n||1)==0,month:dm(dom),year:d.getMonth()==s.getMonth()&&dm(s.getDate())}[r.rep]??n==0)out.push(k)}return out}
+function range(){const a=new Date();a.setHours(12,0,0,0);let b=new Date(a);
+ if(tab=='week'){a.setDate(a.getDate()-(a.getDay()+6)%7);b=new Date(a);b.setDate(a.getDate()+6)}
+ if(tab=='month'){a.setDate(1);b=new Date(a.getFullYear(),a.getMonth()+1,0,12)}return[a,b]}
+function rem(){const[a,b]=range(),all=get('rem',[]);
+ const card=(r,n,due)=>`<div class="card" onclick="openRem(${r.id})"><span class="grow">${esc(r.title)}<small>${describe(r)}</small><small class="b" onclick="event.stopPropagation();toCal(${r.id})">Add to iPhone Calendar</small>${due&&tab!='day'?`<small>Due ${due.slice(0,4).map(d=>fmt(d,{weekday:'short',day:'numeric'})).join(', ')}${due.length>4?' …':''}</small>`:''}</span><div style="text-align:center"><div class="sm ${r.alarm?'gn':'gr'}">Alert ${r.alarm?'on':'off'}</div>${sw(r.alarm,`alarmFlip(${n})`)}</div></div>`;
+ const list=all.map((r,n)=>{if(tab=='all')return card(r,n);const d=dues(r,a,b);return d.length?card(r,n,d):''}).join('');
+ return head('Reminders')+`<div class="chips tabs">${[['day','Daily'],['week','Weekly'],['month','Monthly'],['all','All']].map(([k,t])=>`<span class="${tab==k?'on':''}" onclick="tab='${k}';draw()">${t}</span>`).join('')}</div>`+(list||'<p class="gr">Nothing due.</p>')+`<div class="push">${btn('+ Add reminder','openRem(0)')}</div>`}
+function alarmFlip(n){const l=get('rem',[]);l[n].alarm=!l[n].alarm;setRem(l)}
+function openRem(id){const r=get('rem',[]).find(x=>x.id==id),d=r?new Date(r.at):null;
+ f=r?{...r,rep:r.rep||'none',date:iso(d),time:d.toTimeString().slice(0,5),dom:r.dom??d.getDate()}:{id:0,title:'',note:'',date:today(),time:'09:00',rep:'none',dom:1,n:10,end:'',alarm:true};go('addrem')}
+const field=(label,key,type,show)=>type=='text'||type=='number'?`<div class="card"><div class="grow"><input type="${type}" value="${esc(f[key]??'')}" placeholder="${label}" oninput="f.${key}=this.value"><small>${label}</small></div></div>`:`<div class="card"><div class="grow">${show}<small>${label}</small></div><input class="pick" type="${type}" value="${f[key]||''}" onchange="f.${key}=this.value;draw()"></div>`;
+const chips=(key,o)=>`<div class="chips">${o.map(([v,t])=>`<span class="${f[key]===v?'on':''}" onclick="f.${key}=${typeof v=='string'?`'${v}'`:v};draw()">${t}</span>`).join('')}</div>`;
+function addrem(){const dd=+f.date.slice(8),own=f.dom>1?f.dom:dd;
+ return head(f.id?'Edit reminder':'Add reminder')+field('Title','title','text')+field('Starts','date','date',long(f.date))+field('Time','time','time',clockT(f.time))+'<h3>Repeat</h3>'+chips('rep',[['none','Never'],['daily','Daily'],['week','Weekly'],['fort','Fortnightly'],['month','Monthly'],['year','Yearly'],['days','Custom']])+
+ (f.rep=='month'?'<h3>On which day</h3>'+chips('dom',[[1,'1st'],...(own>1?[[own,'Date: '+own]]:[]),[0,'Last day']]):'')+(f.rep=='days'?field('Repeat every this many days','n','number'):'')+
+ (f.rep!='none'?field('Ends (tap to choose)','end','date',f.end?long(f.end):'Never'):'')+field('Note','note','text')+`<div class="card"><span class="grow">Calendar alert</span>${sw(f.alarm,'f.alarm=this.checked')}</div><div class="push">${btn('Save reminder','saveRem()')}${f.id?btn('Delete reminder','delRem()'):''}</div>`}
+function saveRem(){const at=new Date(f.date+'T'+f.time).getTime(),title=f.title.trim();if(!title||!at||(f.rep=='none'&&at<Date.now()))return alert('Enter a title and a future date and time.');
+ const{date,time,...r}=f;view='rem';setRem([...get('rem',[]).filter(x=>x.id!=f.id),{...r,title,at,n:+f.n||1,id:f.id||Date.now()%2e9|0}])}
+function delRem(){if(!confirm('Delete this reminder?'))return;view='rem';setRem(get('rem',[]).filter(x=>x.id!=f.id))}
+
+const hols=()=>get('hol',[{name:'Friday before AFL Grand Final',date:'',region:'VIC',holiday:true}]);
+function hol(){return head('Holidays')+hols().map((h,n)=>`<div class="card" onclick="openHol(${n})"><span class="grow">${esc(h.name)}<small>${h.region=='VIC'?'Victoria':'Nepal'}. ${h.date?long(h.date):'Date to be added'}</small></span></div>`).join('')+`<div class="push">${btn('+ Add holiday','openHol(-1)')}</div>`}
+function openHol(n){hf={n,...(hols()[n]||{name:'',date:'',region:'VIC',holiday:true})};f=hf;go('addhol')}
+function addhol(){return head(f.n<0?'Add holiday':'Edit holiday')+field('Name','name','text')+field('Date','date','date',f.date?long(f.date):'Choose date')+'<h3>Type</h3>'+chips('region',[['VIC','Victoria public holiday'],['NP','Nepal']])+`<div class="gr sm">Shows on the calendar and in the month’s list.<br>You can edit or delete it later.</div><div class="push">${btn('Save holiday','saveHol()')}${f.n<0?'':btn('Delete holiday','delHol()')}</div>`}
+function saveHol(){if(!f.name.trim()||!f.date)return alert('Enter a name and date.');const l=hols(),{n,...h}=f;if(n<0)l.push(h);else l[n]=h;put('hol',l);go('hol')}
+function delHol(){const l=hols();l.splice(f.n,1);put('hol',l);go('hol')}
+function data(){return head('Import &amp; backup')+[['Import database','New tithis, dates and festivals',"$('#file').click()"],['Back up my data','Save the file to the Files app','backup()'],['Restore a backup','Brings back notes and reminders',"$('#file').click()"]].map(a=>`<div class="card" onclick="${a[2]}"><span class="grow">${a[0]}<small>${a[1]}</small></span></div>`).join('')}
+function backup(){Native.save('bhitte-patro-backup-'+Date.now()+'.json',JSON.stringify({format:'patro-backup',data:{...localStorage}}))}
+let sx=null,sy,tapAt=0;
+addEventListener('touchstart',e=>{sx=e.touches.length==1&&!e.target.closest('input,textarea')?e.touches[0].clientX:null;sy=e.touches[0].clientY},{passive:true});
+addEventListener('touchend',e=>{if(sx===null)return;const x=e.changedTouches[0].clientX-sx,y=e.changedTouches[0].clientY-sy,i=PAGES.indexOf(view);
+ if(i<0||Math.abs(x)<60||Math.abs(x)<1.5*Math.abs(y))return;const n=PAGES[i+(x<0?1:-1)];if(!n)return;
+ if(n=='day'){day=today()}anim=x<0?'fromR':'fromL';go(n)},{passive:true});
+addEventListener('touchend',e=>{const t=e.changedTouches[0];
+ if((view!='rem'&&view!='day')||sx===null||Math.abs(t.clientX-sx)>12||Math.abs(t.clientY-sy)>12||e.target.closest('.card,.chips,header,button,input,textarea')){tapAt=0;return}
+ const now=Date.now();if(now-tapAt<400){tapAt=0;anim='fromL';go('cal')}else tapAt=now},{passive:true});
+function toCal(id){const r=get('rem',[]).find(x=>x.id==id),s=new Date(r.at),end=new Date(s);end.setFullYear(end.getFullYear()+5);
+ const first=dues(r,new Date(iso(s)+'T12:00'),end)[0];if(!first)return alert('This reminder has no dates.');
+ const d8=k=>k.replace(/-/g,''),t=s.toTimeString().slice(0,5).replace(':','')+'00',txt=v=>String(v||'').replace(/([\\;,])/g,'\\$1').replace(/\n/g,'\\n');
+ const md=n=>n==0?'BYMONTHDAY=-1':n>28?'BYMONTHDAY='+Array.from({length:n-27},(_,i)=>28+i)+';BYSETPOS=-1':'BYMONTHDAY='+n;
+ let rule={daily:'FREQ=DAILY',week:'FREQ=WEEKLY',fort:'FREQ=WEEKLY;INTERVAL=2',days:'FREQ=DAILY;INTERVAL='+(r.n||1),month:'FREQ=MONTHLY;'+md(r.dom),year:'FREQ=YEARLY;BYMONTH='+(s.getMonth()+1)+';'+md(s.getDate())}[r.rep];
+ if(rule&&r.end)rule+=';UNTIL='+d8(r.end)+'T235959';
+ const stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,'');
+ share('reminder.ics',['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Bhitte Patro//EN','BEGIN:VEVENT','UID:'+r.id+'@bhittepatro','DTSTAMP:'+stamp,'DTSTART:'+d8(first)+'T'+t,'DURATION:PT30M','SUMMARY:'+txt(r.title),'DESCRIPTION:'+txt(r.note),...(rule?['RRULE:'+rule]:[]),...(r.alarm?['BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:'+txt(r.title),'TRIGGER:PT0M','END:VALARM']:[]),'END:VEVENT','END:VCALENDAR',''].join('\r\n'),'text/calendar')}
+function readme(){return head('Readme')+[['Saving files','Notes are saved inside the app as you type. Tap Save on a day, then choose Save to Files to keep a .txt copy.'],['Reminders','This web app cannot ring or notify you by itself. Tap Add to iPhone Calendar on each reminder. If Calendar is not offered, save the file to Files and open it there.'],['Changing reminders','Editing or deleting here does not update iPhone Calendar. Delete the old calendar event yourself, then add the reminder again.'],['Keep your data safe','Data stays on this phone. Deleting the app or clearing website data can erase it. Back up often under Import / back up.'],['Android and iPhone','The two do not sync. Use a backup file to move your data across.']].map(a=>`<div class="card"><span class="grow">${a[0]}<small>${a[1]}</small></span></div>`).join('')}
+if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
+if('serviceWorker'in navigator&&location.protocol=='https:')navigator.serviceWorker.register('sw.js');
+$('#file').onchange=async e=>{try{
+ const f=JSON.parse(await e.target.files[0].text());
+ if(f.format=='patro-db'&&f.version==1){const db=get('db',{});f.days.forEach(d=>db[d.date]=d);put('db',db)}
+ else if(f.format=='patro-backup'){if(!confirm('Replace current data with this backup?'))return;Object.entries(f.data).forEach(([k,v])=>localStorage.setItem(k,v));Native.sync(JSON.stringify(get('rem',[])))}
+ else throw 0;
+ alert('Import complete.');go('cal');
+}catch(x){alert('That file could not be imported.')}e.target.value=''};
+draw();
+</script>
